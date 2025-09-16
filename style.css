@@ -32,8 +32,6 @@ nav {
 
   line-height: 0;
   padding-block: 1rem;
-
-  
 }
 
 nav ul {
@@ -140,8 +138,6 @@ footer a:hover {
   body {
     width: 90%;
   }
-
-
 }
 @media (width<1200px) {
   header {
